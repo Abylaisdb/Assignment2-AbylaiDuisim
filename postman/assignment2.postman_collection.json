@@ -1,0 +1,163 @@
+{
+  "info": {
+    "name": "Assignment 2 - Events",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Info",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/",
+        "header": []
+      }
+    },
+    {
+      "name": "List",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/events",
+        "header": []
+      }
+    },
+    {
+      "name": "Filter by city",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/events?city=Astana",
+        "header": []
+      }
+    },
+    {
+      "name": "Get one",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/events/a1b2c3d4-0001-4000-8000-000000000001",
+        "header": []
+      }
+    },
+    {
+      "name": "Create",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/events",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Meetup\", \"city\": \"Astana\", \"date\": \"2027-06-01\", \"capacity\": 50}"
+        }
+      }
+    },
+    {
+      "name": "Replace",
+      "request": {
+        "method": "PUT",
+        "url": "{{baseUrl}}/api/events/a1b2c3d4-0001-4000-8000-000000000001",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Meetup\", \"city\": \"Astana\", \"date\": \"2027-06-01\", \"capacity\": 50}"
+        }
+      }
+    },
+    {
+      "name": "Update",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/api/events/a1b2c3d4-0001-4000-8000-000000000001",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"capacity\": 99}"
+        }
+      }
+    },
+    {
+      "name": "Delete",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/events/a1b2c3d4-0005-4000-8000-000000000005",
+        "header": []
+      }
+    },
+    {
+      "name": "Error: invalid JSON",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/events",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{bad"
+        }
+      }
+    },
+    {
+      "name": "Error: validation",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/events",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"capacity\": -1}"
+        }
+      }
+    },
+    {
+      "name": "Error: record not found",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/events/missing",
+        "header": []
+      }
+    },
+    {
+      "name": "Error: method not allowed",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/events",
+        "header": []
+      }
+    },
+    {
+      "name": "Error: unknown path",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/nope",
+        "header": []
+      }
+    }
+  ]
+}
