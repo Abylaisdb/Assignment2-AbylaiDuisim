@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a1b2c3d4-0001-4000-8000-000000000001",
+    "title": "Astana Tech Meetup",
+    "city": "Astana",
+    "date": "2027-02-10",
+    "capacity": 150,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0002-4000-8000-000000000002",
+    "title": "Almaty Jazz Night",
+    "city": "Almaty",
+    "date": "2027-03-05",
+    "capacity": 300,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0003-4000-8000-000000000003",
+    "title": "Startup Pitch Day",
+    "city": "Astana",
+    "date": "2027-03-20",
+    "capacity": 80,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0004-4000-8000-000000000004",
+    "title": "Shymkent Food Festival",
+    "city": "Shymkent",
+    "date": "2027-04-12",
+    "capacity": 500,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-0005-4000-8000-000000000005",
+    "title": "Karaganda Marathon",
+    "city": "Karaganda",
+    "date": "2027-05-01",
+    "capacity": 1000,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  }
+]
